@@ -26,6 +26,6 @@ Third-year Computers & IT student at EELU, Egypt. I'm at the start of my program
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=escanor-A&show_icons=true&hide_title=true&hide_rank=true&theme=default)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=escanor-A&theme=default)
 
 </div>
