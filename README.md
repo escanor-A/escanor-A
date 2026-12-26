@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3200&pause=900&color=2E9EF7&center=true&vCenter=true&width=620&lines=Abdelrahman+El+Derdiry;Computer+%26+IT+student+at+EELU;Learning+Python+and+quantitative+trading" alt="Abdelrahman El Derdiry" />
+<img src="assets/sun.svg" width="44" alt="" />
 
-<img src="assets/languages.svg" alt="Languages and tools: Python, C++, Java, Excel, Git, GitHub, JavaScript" height="30" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3200&pause=900&color=E8A33D&center=true&vCenter=true&width=620&lines=Abdelrahman+El+Derdiry;Computer+%26+IT+student+at+EELU;Learning+Python+and+quantitative+trading" alt="Abdelrahman El Derdiry" />
+
+<img src="assets/tools.svg" alt="Languages and tools: Python, C++, Java, Excel, Power BI, Git, GitHub" height="30" />
 
 </div>
 
