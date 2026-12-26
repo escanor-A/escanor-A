@@ -1,13 +1,19 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=2E9EF7&center=true&vCenter=true&width=680&lines=Abdelrahman+Hamdy;Data+Analyst+%7C+Power+BI+%C2%B7+Python+%C2%B7+Excel;Market+data%3A+stocks+%26+commodities" alt="Abdelrahman Hamdy" />
+<img src="assets/sun.svg" width="44" alt="" />
 
-<img src="assets/languages.svg" alt="Python, C++, Java, Excel, Power BI, Git, GitHub" height="30" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=E8A33D&center=true&vCenter=true&width=680&lines=Abdelrahman+Hamdy+%C2%B7+escanor-A;Data+Analyst+%7C+Power+BI+%C2%B7+Python+%C2%B7+Excel;Market+data%3A+stocks+%26+commodities" alt="Abdelrahman Hamdy, escanor-A" />
+
+<img src="assets/tools.svg" alt="Python, C++, Java, Excel, Power BI, Git, GitHub" height="30" />
+
+<em>Data in its clearest light.</em>
 
 </div>
 
 ```python
-abdelrahman = {
+escanor = {
+    "name":     "Abdelrahman Hamdy",
+    "handle":   "escanor-A",
     "role":     "Data Analyst",
     "stack":    ["Power BI", "Python", "Excel"],
     "focus":    "Market data: stocks & commodities",
